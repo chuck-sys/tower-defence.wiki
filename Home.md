@@ -5,7 +5,7 @@ The current version is: v0.0.0 non-released
 - python2
 - pygame
 
-### Usage/How to play
+### Usage/How to start
 ``` sh
 ./td.py
 ```
