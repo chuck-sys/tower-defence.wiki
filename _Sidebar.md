@@ -1,1 +1,7 @@
-- [[Home|Home]]
+- [[Home]]
+- [[Manual]]
+  - [[About]]
+  - [[Screenshots]]
+  - [[How to Play]]
+- [[Enemies]]
+- [[Towers]]
