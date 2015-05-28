@@ -3,5 +3,6 @@
  - [[About]]
  - [[Screenshots]]
  - [[How to Play]]
+ - [[Multiplayer]]
 - [[Enemies]]
 - [[Towers]]
