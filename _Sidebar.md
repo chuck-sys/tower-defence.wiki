@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Manual]]
+- Manual
   - [[About]]
   - [[Screenshots]]
   - [[How to Play]]
