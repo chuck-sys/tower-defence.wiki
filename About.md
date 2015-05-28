@@ -1,0 +1,4 @@
+# About tower-defence
+This tower-defence program/game was originally designed to help me go through (and thus experience) structuring a game. Because the structure was done better than I had expected, I had expanded this to an (almost) full-fledged game. This was actually for demonstration purposes, but it worked, so this is what it became. At the time of writing, there are some wonky features and bugs, as well as unimplemented towers and enemies.
+
+The inspiration came from (playing) Bloons Tower Defence. It's a fun game. On a completely unrelated subject, one of my classmates was doing a studies project on a tower defence game, so I was like: "why not?" And now, here we are!
