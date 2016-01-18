@@ -1,4 +1,4 @@
-There are different types of enemies in this tower defense game. Some may say that they look and sound a lot like the ones in Bloons Tower Defense. Here are some important attributes of the enemies:
+There are different types of enemies in this tower defense game. Some may even say that they look and sound a lot like the ones in Bloons Tower Defense. Here are some important attributes of the enemies:
 
 | Implemented? | ID | Name | Child | HP | Speed | Notes |
 |--------------|----|------|-------|----|-------|-------|
